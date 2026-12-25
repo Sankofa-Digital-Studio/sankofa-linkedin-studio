@@ -1,0 +1,15 @@
+{
+  "name": "sankofa-linkedin-studio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "license": "UNLICENSED"
+}

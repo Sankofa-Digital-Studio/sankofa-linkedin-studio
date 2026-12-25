@@ -1,0 +1,1 @@
+{"functions":{"api/studio.mjs":{"includeFiles":"studio.html"}},"rewrites":[{"source":"/","destination":"/api/studio"},{"source":"/api/:action(login|logout|drafts)","destination":"/api/studio?action=:action"}]}
